@@ -1,0 +1,201 @@
+/* ===================================
+   GLOBAL ROOT VARIABLES
+=====================================*/
+:root {
+  --wine: #561d25;
+  --chestnut: #ce8147;
+  --gold: #ecdd7b;
+
+  --dark-bg: #4e545c;
+  --dark-card: #5a6069;
+
+  --text-dark: #1e1e1e;
+  --text-light: #ffffff;
+
+  --radius: 14px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+
+  --space-sm: 10px;
+  --space-md: 20px;
+  --space-lg: 40px;
+}
+
+/* ===================================
+   BASE STYLES
+=====================================*/
+body {
+  margin: 0;
+  background: var(--gold);
+  font-family: "Poppins", sans-serif;
+  color: var(--text-dark);
+}
+
+/* ===================================
+   NAVIGATION
+=====================================*/
+.nav {
+  background: var(--wine);
+  color: var(--text-light);
+  padding: var(--space-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow);
+}
+
+.nav-links button {
+  margin-left: 12px;
+  padding: 10px 16px;
+  background: var(--chestnut);
+  border-radius: var(--radius);
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  background: #b56f3f;
+}
+
+.nav-btn.active {
+  background: var(--gold);
+  color: var(--wine);
+  font-weight: 600;
+}
+
+/* ===================================
+   HERO
+=====================================*/
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-lg);
+}
+
+.hero-left h1 {
+  font-size: 2.3rem;
+  color: var(--wine);
+}
+
+.cta-row .btn {
+  background: var(--wine);
+  border-radius: var(--radius);
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  font-size: 1rem;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.cta-row .btn:hover {
+  background: #70333a;
+}
+
+.btn.primary {
+  background: var(--chestnut);
+}
+.btn.primary:hover {
+  background: #b56f3f;
+}
+
+.map-placeholder {
+  width: 300px;
+  height: 220px;
+  background: #fff9c9;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--wine);
+  font-weight: 600;
+}
+
+/* ===================================
+   FEATURES
+=====================================*/
+.features {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-lg);
+}
+
+.feature {
+  width: 30%;
+  background: #fff9d8;
+  padding: var(--space-md);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ===================================
+   DASHBOARD
+=====================================*/
+.container {
+  display: flex;
+  padding: var(--space-lg);
+  gap: 20px;
+}
+
+.left-col {
+  width: 65%;
+}
+
+.right-col {
+  width: 35%;
+}
+
+.card {
+  background: #fff9d8;
+  padding: var(--space-md);
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--wine);
+}
+
+/* METER */
+.meter {
+  background: #d3d3d3;
+  height: 22px;
+  border-radius: var(--radius);
+}
+.meter-bar {
+  height: 22px;
+  background: var(--wine);
+  border-radius: var(--radius);
+  width: 40%;
+}
+
+/* ===================================
+   ALERTS
+=====================================*/
+.alerts-list {
+  padding: 0;
+  list-style: none;
+}
+
+.alerts-list li {
+  background: #fff9d8;
+  padding: 10px;
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  box-shadow: var(--shadow);
+}
+
+/* ===================================
+   FOOTER
+=====================================*/
+.footer {
+  background: var(--wine);
+  color: white;
+  text-align: center;
+  padding: 16px;
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<style>* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: #ecdd7b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1200px; /* controls overall page width */
+  align-items: center;
+  justify-content: space-between; /* space between card and image */
+  padding: 0 40px;
+}
+
+/* LEFT LOGIN CARD */
+.card {
+  flex: 1;
+  max-width: 450px; /* slightly bigger login card */
+  background: #fff9d8;
+  padding: 40px 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+  text-align: center;
+}
+
+/* LOGO */
+.logo {
+  width: 160px;
+  margin: 0 auto 10px;
+}
+
+/* TITLE */
+h2 {
+  color: #561d25;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 25px;
+  border: 1.5px solid #d2c7a5;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-color: #561d25;
+  box-shadow: 0 0 6px rgba(86,29,37,0.3);
+}
+
+/* PASSWORD TOGGLE ICON */
+.password-box {
+  position: relative;
+}
+
+.password-box span {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+}
+
+/* REMEMBER ME */
+.remember {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px 0 20px;
+  font-size: 0.9rem;
+}
+
+/* BUTTON */
+button {
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: #561d25;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #70333a;
+}
+
+/* LINKS */
+p {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+a {
+  color: #561d25;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* RIGHT IMAGE */
+.image-section {
+  flex: 1.2; /* make image take more space than the card */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-section img {
+  width: 100%; /* full width of its container */
+  max-width: 700px; /* increase maximum size */
+  border-radius: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .image-section {
+    margin-top: 30px;
+  }
+
+  .image-section img {
+    max-width: 90%;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+}
+</style>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT IMAGE SECTION -->
+    <div class="image-section">
+      <img src="logo2enh.png" alt="Login Image">
+    </div>
+
+    <!-- RIGHT LOGIN CARD -->
+    <div class="card">
+
+      
+
+      <h2>Login</h2>
+
+      <input type="text" id="loginUser" placeholder="Username">
+
+      <div class="password-box">
+        <input type="password" id="loginPass" placeholder="Password">
+        <span onclick="togglePass('loginPass')">👁️</span>
+      </div>
+
+      <label class="remember">
+        <input type="checkbox"> Remember Me
+      </label>
+
+      <button>Login</button>
+
+      <p>New user? <a href="signup.html">Sign Up</a></p>
+      <p id="loginMsg"></p>
+
+    </div>
+
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

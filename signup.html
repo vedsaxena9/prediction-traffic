@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  
+</head>
+<style>body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: #ecdd7b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  width: 90%;
+  max-width: 1200px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.image-side {
+  flex: 1;
+  text-align: center;
+}
+
+.image-side img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.card {
+  background: #fff9d8;
+  padding: 35px;
+  width: 350px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+  text-align: center;
+}
+
+h2 {
+  color: #561d25;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 14px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  background: #561d25;
+  color: white;
+  cursor: pointer;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box span {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+small {
+  color: #555;
+}
+
+a {
+  color: #561d25;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#signupMsg {
+  margin-top: 10px;
+  font-weight: 600;
+}
+</style>
+<body>
+
+<div class="container">
+  <div class="image-side">
+    <img src="logo2enh.png" alt="Sign Up Image">
+  </div>
+
+  <div class="card">
+    <h2>Sign Up</h2>
+
+    <input type="text" id="signupUser" placeholder="Username">
+
+    <div class="password-box">
+      <input type="password" id="signupPass" placeholder="Password">
+      <span onclick="togglePass('signupPass')">👁️</span>
+    </div>
+
+    <small>Password must be 6+ characters & include a number</small>
+
+    <button onclick="signup()">Create Account</button>
+
+    <p>Already have an account? <a href="login.html">Login</a></p>
+    <p id="signupMsg"></p>
+  </div>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

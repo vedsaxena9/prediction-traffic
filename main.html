@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RoadSense AI — Traffic Predictor (Prototype)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">RoadSense AI</div>
+    <nav class="nav-links">
+      <button id="btn-home" class="nav-btn active">Home</button>
+      <button id="btn-dashboard" class="nav-btn">Dashboard</button>
+      <button id="btn-alerts" class="nav-btn">Alerts</button>
+     <button id="themeToggle">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Landing -->
+    <section id="home" class="page page-visible">
+      <div class="hero">
+        <div class="hero-left">
+          <h1>AI Traffic Predictor</h1>
+          <p>Forecast congestion, detect incidents, and plan routes smarter with RoadSense AI.</p>
+          <div class="cta-row">
+            <button id="predict-now" class="btn primary">Predict Now</button>
+            <button id="view-dashboard" class="btn">View Dashboard</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="map-placeholder">Map Preview</div>
+        </div>
+      </div>
+
+      <section class="features">
+        <div class="feature">
+          <h3>Real-time predictions</h3>
+          <p>Short-term (30 min – 2 hrs) congestion forecasts using multi-source data.</p>
+        </div>
+        <div class="feature">
+          <h3>Event-aware alerts</h3>
+          <p>News, weather and incident events are converted into model signals.</p>
+        </div>
+        <div class="feature">
+          <h3>Interactive timeline</h3>
+          <p>See predicted traffic levels minute-by-minute.</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="page">
+      <div class="container">
+        <div class="left-col">
+          <div class="card map-card">
+            <div class="card-title">Live Map</div>
+            <div id="map" class="map-placeholder large">Interactive Map Placeholder</div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Prediction Timeline (next 60 mins)</div>
+            <div id="timeline" class="timeline"></div>
+          </div>
+        </div>
+
+        <aside class="right-col">
+          <div class="card">
+            <div class="card-title">Congestion Meter</div>
+            <div class="meter">
+              <div id="meter-bar" class="meter-bar"></div>
+            </div>
+            <div id="meter-label" class="meter-label">Loading...</div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Quick Stats</div>
+            <ul class="stats-list">
+              <li>Avg speed: <span id="avg-speed">--</span> km/h</li>
+              <li>Active incidents: <span id="incidents">--</span></li>
+              <li>Weather impact: <span id="weather-impact">--</span></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Alerts -->
+    <section id="alerts" class="page">
+      <div class="container narrow">
+        <div class="card">
+          <div class="card-title">Active Alerts</div>
+          <ul id="alerts-list" class="alerts-list">
+            <li class="muted">Loading alerts...</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> RoadSense AI — Prototype</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
